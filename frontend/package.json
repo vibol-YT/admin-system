@@ -21,7 +21,6 @@
     "react-dom": "^19.2.6",
     "react-router-dom": "^7.16.0",
     "recharts": "^3.8.1",
-    "router-dom": "^3.0.3",
     "shadcn": "^4.8.3",
     "tailwind-merge": "^3.6.0",
     "tailwindcss": "^4.3.0",
@@ -37,6 +36,6 @@
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.6.0",
     "path": "^0.12.7",
-    "vite": "^8.0.12"
+    "vite": "^8.0.16"
   }
 }
